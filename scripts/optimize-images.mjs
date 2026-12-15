@@ -1,5 +1,5 @@
 /**
- * Сжатие + WebP для сексология.com (Sex-technology).
+ * Сжатие + WebP для sexologiya.pro (Sex-technology).
  * Оригиналы → assets/images/_originals/ (один раз, локально).
  *
  * npm run images:optimize

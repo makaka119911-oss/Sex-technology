@@ -9,4 +9,4 @@ VK_USER_ID = "34157047"
 #   wrangler secret put TELEGRAM_BOT_TOKEN
 TELEGRAM_CHAT_ID = "-1002313355102"
 # Разрешенные Origin через запятую (ваш сайт + localhost для теста)
-ALLOWED_ORIGINS = "https://makaka119911-oss.github.io,https://xn--c1adkgfrbtc9l.com,http://localhost:8787"
+ALLOWED_ORIGINS = "https://makaka119911-oss.github.io,https://sexologiya.pro,http://localhost:8787"

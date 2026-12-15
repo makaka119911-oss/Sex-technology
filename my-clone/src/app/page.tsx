@@ -19,7 +19,7 @@ export default function Home() {
       <p className="mt-4 text-sm leading-relaxed text-white/60">
         О терапии, консультациях и женских кругах — на{" "}
         <a
-          href="https://сексология.com/"
+          href="https://sexologiya.pro/"
           className="text-[#d4af37]/95 underline-offset-4 hover:underline"
           target="_blank"
           rel="noreferrer"
@@ -33,7 +33,7 @@ export default function Home() {
           Перейти в каталог
         </Link>
         <a
-          href="https://сексология.com/"
+          href="https://sexologiya.pro/"
           className={buttonVariants({ variant: "outline", size: "lg" })}
           target="_blank"
           rel="noreferrer"

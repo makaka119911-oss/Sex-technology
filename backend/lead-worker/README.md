@@ -70,7 +70,7 @@ URL воркера вида `https://sex-technology-lead-worker.<subdomain>.work
 
 ```bash
 curl -s -X POST https://sex-technology-lead-worker.territory-love.workers.dev \
-  -H "Origin: https://xn--c1adkgfrbtc9l.com" \
+  -H "Origin: https://sexologiya.pro" \
   -H "Content-Type: application/json" \
   -d '{"name":"Проверка","contact":"тест","format":"тест","message":"проверка канала"}'
 ```
