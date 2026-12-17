@@ -646,6 +646,102 @@
         window.__SHOP_BASE__ = window.__SHOP_BASE__ || '';
         window.__SHOP_APP_ORIGIN__ = window.__SHOP_APP_ORIGIN__ || 'https://my-clone-lac-eight.vercel.app';
     </script>
+
+    <!-- structured data: Organization, Person, FAQPage (для поиска и ИИ-ответов) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://sexologiya.pro/#website",
+      "url": "https://sexologiya.pro/",
+      "name": "Территория любви",
+      "inLanguage": "ru"
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://sexologiya.pro/#organization",
+      "name": "Территория любви — секс-терапия для женщин",
+      "url": "https://sexologiya.pro/",
+      "description": "Секс-терапия для женщин: индивидуальные консультации, женские круги и погружения. Помогаем с либидо, оргазмом, стыдом и последствиями травм.",
+      "areaServed": {
+        "@type": "City",
+        "name": "Москва"
+      },
+      "telephone": "+79055959996",
+      "email": "Tan4ik@gmail.com",
+      "sameAs": [
+        "https://t.me/Tan4ik77G"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sexologiya.pro/#tatiana",
+      "name": "Татьяна Солнечная",
+      "jobTitle": "Психолог, сексолог",
+      "worksFor": {
+        "@id": "https://sexologiya.pro/#organization"
+      },
+      "telephone": "+79055959996",
+      "sameAs": [
+        "https://t.me/Tan4ik77G"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sexologiya.pro/#victoria",
+      "name": "Виктория Румянцева",
+      "jobTitle": "Психолог, сексолог",
+      "worksFor": {
+        "@id": "https://sexologiya.pro/#organization"
+      },
+      "telephone": "+79261145848",
+      "sameAs": [
+        "https://t.me/ViktoriaRum"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://sexologiya.pro/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Подойдёт ли вам терапия, если я никогда не была у психолога?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, мы мягко объясняем, как проходит процесс, и вы двигаетесь в своём темпе без давления. Мы создаём комфортные условия для новичков."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Нужно ли говорить о самых личных деталях?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Вы сами решаете, чем делиться. Мы создаём пространство, где можно говорить ровно настолько, насколько вам сейчас безопасно. Никакого давления."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Работаете ли вы онлайн?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да, доступны онлайн-сессии и онлайн-круги для женщин, если вы не можете приехать лично. Формат онлайн также эффективен."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Будете ли вы осуждать мои фантазии и желания?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Наша задача — поддерживать, а не оценивать. Мы работаем с принятием и уважением к вашему опыту, без осуждения."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
 </head>
 <body>
     <!-- Прелоадер -->
